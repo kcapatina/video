@@ -1,0 +1,95 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fixed-Width Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Modak&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Georgia;
+        src: url(Georgia.ttf);
+    } body {
+        background: aliceblue;
+    } #page {
+        width: 1024px;
+        height: 1325px;
+        background: aliceblue;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+    } #banner {
+        width: 1024px;
+    } h1 {
+        font: 48pt/1.4em 'Modak';
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: navajowhite;
+        text-shadow: 2px 3px 6px gray;
+    } p {
+        font: 14pt/1.4em Georgia;
+        width: 768px;
+        margin: 24px auto;
+    } .float-left {
+        width: 300px;
+        float: left;
+        margin: 0 24px 0 0;
+        border: 5px solid pink;
+        box-shadow: 2px 3px 6px pink;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Georgia;
+        list-style: none;
+        float: left;
+        width: 50%;
+        height: 40px;
+        text-align: center;
+        background: rgba(169,225,245,0.80);
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } a li:hover {
+        background: rgba(169,225,245,0.50);
+    } #arrow {
+        width: 50px;
+        height: 50px;
+        margin: 50px 0 0 24px;
+        display: block;
+    } video {
+        margin: 80px auto;
+        display: block;
+        box-shadow: 2px 3px 6px pink;
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="riize2.jpg" />
+        <ul>
+         <!-- Local or Relative Link -->
+            <a href="index.html"> <li>Home</li> </a>
+            <li>Take A Look!</li>
+        </ul>
+
+        <h1>Inside the Park</h1>
+        <p><img class="float-left" src="wonbin.png" />
+        <!-- Absolute or Global Link -->
+            <a href= "https://www.smentertainment.com/en/artist/riize/" target="_blank"> RIIZE </a> released adorable teasers for a new project, 'WE LITTLE RIIZE.' 
+            On March 18 at midnight, RIIZE rolled out new teaser photos through social media and anticipated a new project. In the teasers, the members are dressed in the adorable mascot dolls that the members designed themselves. 
+            The photos were shared with a short explanation about each mascot with the caption "COMING SOON." So stay tuned for the upcoming RIIZE content!</p>
+        <video width="640" height="360" controls poster="riizemovie.jpg"> 
+            <source src="riizemovie.mp4">
+        </video>
+    <!-- Anchor Link -->
+    <a href="#banner">
+    <img id="arrow" src="arrow.png" />
+    </a>
+    </div>
+</body>
+</html>
